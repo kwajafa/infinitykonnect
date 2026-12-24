@@ -18,8 +18,8 @@ Then open http://localhost:8000.
 
 ## Publish
 
-Upload the folder to any web host, or in GitHub go to Settings, Pages, and deploy from the `main` branch root.
-Once the site has a domain, change `og:image` in `index.html` to the full address of `social-card.png` so link previews show it.
+The site is set up for GitHub Pages at https://kwajafa.github.io/infinitykonnect/, deployed from the `main` branch root (Settings, Pages).
+If you move to your own domain, update `og:url` and `og:image` in `index.html` to match.
 
 ## Logo
 
