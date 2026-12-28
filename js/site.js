@@ -167,11 +167,16 @@
   // "Ask about…" links choose the matching option in the contact form
   document.querySelectorAll('[data-need]').forEach(l => l.addEventListener('click', () => { $('need').value = l.dataset.need; }));
 
-  // There is no server: the form writes an email for the visitor to send.
+  // There is no server: the form writes a WhatsApp message or an email for the visitor to send.
   $('form').addEventListener('submit', e => {
     e.preventDefault();
     const v = id => $(id).value.trim();
-    const body = [v('msg'), '', `Name: ${v('name')}`, v('biz') && `Business: ${v('biz')}`, `Need: ${v('need')}`].filter(t => t !== false && t !== undefined).join('\r\n');
+    const body = [v('msg'), '', `Name: ${v('name')}`, v('biz') ? `Business: ${v('biz')}` : false, `Need: ${v('need')}`].filter(t => t !== false && t !== undefined).join('\r\n');
+    if (e.submitter?.value !== 'mail') {
+      window.open(`https://wa.me/2348037602303?text=${encodeURIComponent(body.replace(/\r/g, ''))}`, '_blank', 'noopener');
+      $('note').textContent = 'WhatsApp should now be open with the message ready. If nothing opened, message or call 0803 760 2303.';
+      return;
+    }
     location.href = `mailto:kwajafamusa@gmail.com?subject=${encodeURIComponent('Website enquiry: ' + v('need'))}&body=${encodeURIComponent(body)}`;
     $('note').textContent = 'Your email app should now be open with the message ready. If nothing opened, write to kwajafamusa@gmail.com or call 0803 760 2303.';
   });

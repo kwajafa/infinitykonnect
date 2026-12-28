@@ -19,6 +19,7 @@ section{padding:clamp(56px,8vw,112px) var(--pad)}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:2px solid transparent;border-radius:99px;font:600 16px/1.2 Onest,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
 .hot{background:var(--hot);color:var(--ink)}.hot:hover{background:#ff7d57}
+.wa{background:#25d366;color:var(--ink);gap:9px}.wa:hover{background:#5fe28f}.wa svg{flex:none}
 .light{background:#fff;color:var(--ink)}.light:hover{background:var(--pale)}
 .line{border-color:#fff;color:#fff}.line:hover{background:#fff;color:var(--ink)}
 
@@ -140,7 +141,8 @@ form p{font-size:15px;margin-top:12px}
 footer{background:var(--ink);color:#fff;padding:40px var(--pad);display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}footer nav a{padding:10px 0;text-decoration:none}footer nav a:hover{text-decoration:underline}
 footer p{font-size:15px}footer .slogan{font:600 18px/1.3 Sora,sans-serif}
-.quick{display:none}
+.quick{position:fixed;right:24px;bottom:24px;z-index:4}.quick .btn:not(.wa){display:none}
+.send{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
 
 @media(max-width:1120px){
   .wide{display:none!important}.tall{display:block!important}
@@ -159,7 +161,8 @@ footer p{font-size:15px}footer .slogan{font:600 18px/1.3 Sora,sans-serif}
 @media(max-width:860px){
   .head,.contact,.think,.faq{grid-template-columns:minmax(0,1fr)}
   .grid article,.grid .s1,.grid .s2,.grid .s5,.grid .s6{grid-column:span 6}
-  .quick{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:4;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink)}
+  .quick{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink)}
+  .quick .btn:not(.wa){display:inline-flex}.quick .btn{padding-inline:8px}
   .how ol.wait li:last-child::after,.how ol.play li:last-child::after{right:auto;animation:none}
   .how ol{grid-template-columns:minmax(0,1fr)}
   .how li{padding:2px 0 34px 56px}
