@@ -4,7 +4,7 @@ The company website for Infinitykonnect, Sokoto State, Nigeria. Plain HTML, CSS 
 
 - `index.html`: all page content
 - `css/site.css`: styles; brand colours are at the top
-- `js/site.js`: hero animation, phone menu and contact form
+- `js/site.js`: loop animation, idea picker, phone menu and contact form
 - `assets/brand`: logo files
 - `assets/fonts`: Sora and Onest, self-hosted under the SIL Open Font License
 
@@ -18,8 +18,8 @@ Then open http://localhost:8000.
 
 ## Publish
 
-The site is set up for GitHub Pages at https://kwajafa.github.io/infinitykonnect/, deployed from the `main` branch root (Settings, Pages).
-If you move to your own domain, update `og:url` and `og:image` in `index.html` to match.
+The site is live at https://infinitykonnect.ng through GitHub Pages, deployed from the `main` branch root.
+Keep the `CNAME` file: it connects the domain. Every push to `main` goes live within a few minutes.
 
 ## Logo
 
