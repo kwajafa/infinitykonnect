@@ -1,12 +1,12 @@
-# Infinitykonnect website
+# InfinityKonnect website
 
-The company website for Infinitykonnect, Sokoto State, Nigeria. Plain HTML, CSS and JavaScript with no build step.
+The company website for InfinityKonnect, Sokoto State, Nigeria. Plain HTML, CSS and JavaScript with no build step.
 
 - `index.html`: all page content
 - `css/site.css`: styles; brand colours are at the top
-- `js/site.js`: loop animation, idea picker, phone menu and contact form
+- `js/site.js`: dot-screen pictures, invoice demo, idea picker, phone menu and contact form
 - `assets/brand`: logo files
-- `assets/fonts`: Sora and Onest, self-hosted under the SIL Open Font License
+- `assets/fonts`: Red Hat Display and Red Hat Text, self-hosted under the SIL Open Font License. `naira.woff2` holds only the ₦ sign, which those fonts lack
 
 ## Preview
 
@@ -26,12 +26,14 @@ Keep the `CNAME` file: it connects the domain. Every push to `main` goes live wi
 | File | Use |
 | --- | --- |
 | `logo.svg`, `logo.png` | White or light backgrounds |
-| `logo-white.svg` | Blue or dark backgrounds |
+| `logo-white.svg` | Dark backgrounds |
 | `logo-mono.svg` | One-colour printing and stamps |
 | `mark.svg`, `mark-white.svg` | Symbol without the name |
 | `icon.svg`, `icon-1024.png` | App icon and social profile picture |
 
-Colours: blue `#1c2fe0`, orange `#ff6033`, ink `#0a0e33`, pale `#e3e6ff`.
+Colours: ink `#101312`, lime `#c8f542`, green `#4c9900` (use in place of lime on white), mist `#eef2e6`.
+
+When you change a logo, style or script file, raise the `?v=` number after its name in `index.html` so visitors get the new one.
 
 ## Contact form
 
